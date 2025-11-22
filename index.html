@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="Developed by Osama Mohamed" />
+  <meta name="keywords" content="HTML, CSS, JS, Landing Page, AOS" />
+
+  <title>خدمة احترافية — صفحة هبوط</title>
+
+  <!-- AOS CSS (Animation On Scroll) -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Font Awesome (Icons) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#hero">خدماتنا</a>
+
+      <button id="navToggle" class="nav-toggle" aria-label="فتح القائمة">
+        <i class="fa fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#team">فريقنا</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="container hero-inner">
+      <div class="hero-text" data-aos="fade-up">
+        <h1>حلول رقمية عصرية تُسرّع نجاحك</h1>
+        <p>نصمم وننفّذ واجهات وتجارب مستخدم احترافية تناسب عملك.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">اطلب عرضاً الآن</a>
+          <a href="#services" class="btn btn-outline">استكشف الخدمات</a>
+        </div>
+      </div>
+
+      <div class="hero-media" data-aos="fade-left">
+        <img src="/images/_613679e9-3874-4970-9277-2f419813102e.jpg" alt="تصميم واجهات" loading="lazy">
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">خدماتنا</h2>
+      <p class="section-sub" data-aos="fade-up" data-aos-delay="80">حلول متكاملة تناسب المشاريع الصغيرة والمتوسطة والشركات</p>
+
+      <div class="grid services-grid">
+        <article class="card" data-aos="zoom-in">
+          <div class="card-icon"><i class="fa-solid fa-paintbrush"></i></div>
+          <h3>تصميم واجهات UI/UX</h3>
+          <p>تصميم واجهات بيانية وتجربة مستخدم سلسة تُحسّن معدلات التحويل.</p>
+          <a class="card-link" href="#contact">اطلب الخدمة</a>
+        </article>
+
+        <article class="card" data-aos="zoom-in" data-aos-delay="80">
+          <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>تطوير الواجهات</h3>
+          <p>واجهات HTML/CSS/JS خفيفة وسريعة ومتوافقة مع كل الأجهزة.</p>
+          <a class="card-link" href="#contact">اطلب الخدمة</a>
+        </article>
+
+        <article class="card" data-aos="zoom-in" data-aos-delay="160">
+          <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>تحسين الأداء والـSEO</h3>
+          <p>تقنيات تحسين سرعة الصفحة وممارسات SEO أساسية لظهور أفضل.</p>
+          <a class="card-link" href="#contact">اطلب الخدمة</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section alt" id="about">
+    <div class="container about-inner">
+      <div class="about-text" data-aos="fade-right">
+        <h2>لماذا تختارنا؟</h2>
+        <ul class="features">
+          <li><i class="fa-solid fa-check"></i> تصميم حديث ومتجاوب</li>
+          <li><i class="fa-solid fa-check"></i> سرعة في التسليم وجودة في التنفيذ</li>
+          <li><i class="fa-solid fa-check"></i> دعم فني ومتابعة بعد التسليم</li>
+        </ul>
+      </div>
+      <div class="about-media" data-aos="fade-left">
+        <img src="/images/_fd774c52-6c0c-4c6c-9580-ee2df76a2a65.jpg" alt="team" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section" id="team">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">فريقنا</h2>
+      <div class="grid team-grid">
+        <div class="team-card" data-aos="flip-left">
+          <img src="/images/ChatGPT Image Nov 22, 2025, 01_59_11 PM.png" alt="member" loading="lazy">
+          <h4>علي محمد</h4>
+          <p>مصمم واجهات</p>
+        </div>
+        <div class="team-card" data-aos="flip-left" data-aos-delay="80">
+          <img src="/images/female-8794204_1280.png" alt="member" loading="lazy">
+          <h4>منى أحمد</h4>
+          <p>مطور واجهات</p>
+        </div>
+        <div class="team-card" data-aos="flip-left" data-aos-delay="160">
+          <img src="/images/f819e4d4f5b6a266a71f8a5248003e39.jpg" alt="member" loading="lazy">
+          <h4>خالد سمير</h4>
+          <p>محسن أداء</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">تواصل معنا</h2>
+      <div class="contact-grid" data-aos="fade-up" data-aos-delay="80">
+        <form class="contact-form" action="#" novalidate>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="الاسم" required>
+            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+          </div>
+          <textarea name="message" rows="6" placeholder="رسالتك..." required></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">أرسل الرسالة</button>
+            <button type="reset" class="btn btn-outline">مسح</button>
+          </div>
+        </form>
+
+        <aside class="contact-info">
+          <h3>معلومات التواصل</h3>
+          <p><i class="fa-solid fa-phone"></i> +20 100 000 0000</p>
+          <p><i class="fa-solid fa-envelope"></i> info@example.com</p>
+          <p><i class="fa-solid fa-location-dot"></i> القاهرة، مصر</p>
+          <div class="small-note">نرد عادة خلال 24 ساعة عمل.</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>جميع الحقوق محفوظة © <span id="year"></span></div>
+      <div class="socials">
+        <a href="#" aria-label="facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="twitter"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#" aria-label="linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+
+  <!-- Main JS (defer for performance) -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
